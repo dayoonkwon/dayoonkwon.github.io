@@ -24,7 +24,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am an environmental epidemiologist who uses multi-omics data to investigate how environmental exposures shape human health across the life course.
+I am an environmental epidemiologist who uses omics data to investigate how environmental exposures shape human health across the life course.
 
 At [Stanford](https://med.stanford.edu/cardenas-lab.html), I develop epigenetic biomarkers and aging clocks to understand how early-life exposures influence long-term health trajectories.
 
